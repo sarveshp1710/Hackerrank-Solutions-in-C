@@ -39,3 +39,5 @@ _Output_ :
 * * * * * * * * * * * *
 ```
 _Solution_ : SpiralPatternUsingAsterisk.c
+
+More Solutions are on the way!!!
