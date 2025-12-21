@@ -40,4 +40,27 @@ _Output_ :
 ```
 _Solution_ : SpiralPatternUsingAsterisk.c
 
+<h3> 2) Number Pattern</h3>
+Link -> https://www.hackerrank.com/challenges/printing-pattern-2/problem
+
+_Input_ : 7
+
+_Output_ : 
+```
+7 7 7 7 7 7 7 7 7 7 7 7 7 
+7 6 6 6 6 6 6 6 6 6 6 6 7 
+7 6 5 5 5 5 5 5 5 5 5 6 7 
+7 6 5 4 4 4 4 4 4 4 5 6 7 
+7 6 5 4 3 3 3 3 3 4 5 6 7 
+7 6 5 4 3 2 2 2 3 4 5 6 7 
+7 6 5 4 3 2 1 2 3 4 5 6 7 
+7 6 5 4 3 2 2 2 3 4 5 6 7 
+7 6 5 4 3 3 3 3 3 4 5 6 7 
+7 6 5 4 4 4 4 4 4 4 5 6 7 
+7 6 5 5 5 5 5 5 5 5 5 6 7 
+7 6 6 6 6 6 6 6 6 6 6 6 7 
+7 7 7 7 7 7 7 7 7 7 7 7 7
+```
+_Solution_ : NumberPattern.c
+
 More Solutions are on the way!!!
