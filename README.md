@@ -41,6 +41,7 @@ _Output_ :
 _Solution_ : SpiralPatternUsingAsterisk.c
 
 <h3> 2) Number Pattern</h3>
+
 Link -> https://www.hackerrank.com/challenges/printing-pattern-2/problem
 
 _Input_ : 7
